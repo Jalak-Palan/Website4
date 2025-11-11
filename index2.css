@@ -1,0 +1,811 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Navbar container */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #0e0f12; /* dark background */
+  padding: 10px 50px;
+  font-family: Arial, sans-serif;
+  background-image: url(https://www.delhivery.com/);
+}
+
+/* Logo */
+.navbar .logo {
+  font-size: 28px;
+  font-weight: 900;
+  color: #fff;
+  letter-spacing: 1px;
+ 
+}
+
+.navbar .logo span {
+  color: #e74c3c; /* red accent */
+}
+
+/* Center links */
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navbar ul li a:hover {
+    
+  color: #e74c3c; /* hover red */
+}
+
+/* Right button */
+.navbar .btn1 {
+  background-color: #fff;
+  color: #000;
+  font-weight: bold;
+  font-size: 15px;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.3s;
+}
+
+.navbar .btn1:hover {
+  background-color: #e6e6e6;
+}
+
+.navbar .btn1 i {
+  font-size: 12px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .navbar ul {
+    display: none;
+  }
+  .navbar {
+    justify-content: space-between;
+  }
+}
+.dropdown {
+  position: absolute;
+  top: 45px;
+  left: 2;
+  background-color: #191212;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  display: none;
+  min-width: 230px;
+  padding: 10px 0;
+  z-index: 100;
+  color: #0e0f12;
+}
+
+.dropdown::before {
+  content: "";
+  position: absolute;
+  top: -8px;
+  left: 20px;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-bottom: 8px solid #fff;
+}
+
+.dropdown-item {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  color: #000;
+  text-decoration: none;
+  transition: background 0.3s;
+  color: red;
+}
+
+.dropdown-item i {
+  color: #e74c3c;
+  font-size: 18px;
+  margin-right: 12px;
+}
+
+.dropdown-item:hover {
+  background-color: #f2f2f2;
+}
+
+/* Show dropdown on hover */
+.navbar ul li:hover .dropdown {
+  display: block;
+}
+
+/* Ship Now button */
+.btn1 {
+  background-color: #fff;
+  color: #000;
+  font-weight: bold;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: px;
+}
+    .banner-container {
+      overflow: hidden;
+      white-space: nowrap;
+      background-color: #fdd;
+      padding: 10px 0;
+      border-top: 2px solid #000;
+      border-bottom: 2px solid #000;
+    }
+
+    .banner-text {
+      display: inline-block;
+      padding-left: 100%;
+      animation: scroll-left 80s linear infinite;
+      font-family: sans-serif;
+      font-size: 1.2rem;
+      color: black;
+    }
+
+    .banner-container:hover .banner-text {
+      animation-play-state: paused;
+    }
+
+    @keyframes scroll-left {
+      0% {
+        transform: translateX(0);
+      }
+      100% {
+        transform: translateX(-100%);
+      }
+    }
+
+    .highlight {
+      color: rgb(19, 17, 17);
+    }
+.promo-section {
+  flex: 1;
+  background: url('https://images.unsplash.com/photo-1581091870622-3c5f7e6d9f5e') center/cover no-repeat;
+  position: relative;
+  color: white;
+  padding: 40px;
+  min-width: 300px;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 40px;
+  border-radius: 10px;
+}
+
+.overlay h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.overlay span {
+  color: #ff3c3c;
+  font-weight: bold;
+}
+
+.tracking-section {
+  flex: 1;
+  background: white;
+  padding: 40px;
+  min-width: 300px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.tabs button {
+  padding: 10px 20px;
+  border: none;
+  background: #eee;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.tabs .active {
+  background: #000;
+  color: white;
+}
+
+h2 {
+  margin-bottom: 10px;
+}
+
+.track-options {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.track-options button {
+  padding: 8px 16px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.track-options .selected {
+  background: #000;
+  color: white;
+  border-color: #000;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.otp-btn {
+  width: 100%;
+  padding: 12px;
+  background: #000;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.note {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.app-links {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.app-links img {
+  height: 40px;
+}
+.background{
+  background-image: url(https://www.delhivery.com/_nuxt/img/homepage.ca1e7bc.webp);
+  height: 550px;
+  width: 95%;
+  background-size: cover;
+  margin-top: 20px;
+  margin-left: 40px;
+  display: flex;
+  
+}
+#inner-text{
+  color: rgb(254, 2, 2);
+  font-weight: bold;
+}
+.write{
+  color: whitesmoke;
+  font-size: 40px;
+  padding-top: 200px;
+  margin-left: 150px;
+}
+.under-text{
+  color: white;
+  font-size: 25px;
+  margin-top: 70px;
+  margin-left: 150px;
+}
+    .container {
+      max-width: 400px;
+      width: 100%;
+      border: 1px solid #ddd;
+      padding: 2rem;
+      box-shadow: 0 0 10px rgba(0,0,0,0.05);
+      background-color: white;
+    }
+
+    .tabs {
+      display: flex;
+      border-bottom: 2px solid #eee;
+      margin-bottom: 1.5rem;
+    }
+
+    .tab {
+      flex: 1;
+      text-align: center;
+      padding: 0.75rem;
+      cursor: pointer;
+      font-weight: bold;
+      color: #000000;
+    }
+
+    .tab.active {
+      color: rgb(225, 208, 208);
+      border-bottom: 3px solid red;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      margin-bottom: 1rem;
+    }
+
+    .options {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 1rem;
+    }
+
+    .option {
+      flex: 1;
+      text-align: center;
+      padding: 0.5rem;
+      border: 1px solid #ccc;
+      margin-right: 0.5rem;
+      cursor: pointer;
+      font-weight: bold;
+      color: #110808;
+      background: #f9f9f9;
+    }
+
+    .option:last-child {
+      margin-right: 0;
+    }
+
+    .option.active {
+      background: black;
+      color: rgb(240, 234, 234);
+    }
+
+    input[type="text"] {
+      width: 100%;
+      padding: 0.75rem;
+      margin-bottom: 1rem;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+    }
+
+    button {
+      width: 100%;
+      padding: 0.75rem;
+      background: rgb(5, 5, 5);
+      color: white;
+      border: none;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .note {
+      text-align: center;
+      font-size: 0.85rem;
+      margin-top: 2rem;
+      color: #0d0505;
+    }
+
+    .app-links {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .app-links img {
+      height: 40px;
+      cursor: pointer;
+    }
+    .form{
+          font-family: Arial, sans-serif;
+      
+      margin: 0;
+      padding: 2rem;
+    }
+.timeline svg {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    height: 200px;
+    z-index: 0;
+  }
+
+  /* Stats Cards */
+  .stats {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    position: relative;
+    z-index: 1;
+    padding-top: 120px;
+  }
+
+  .card {
+    width: 210px;
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+    padding: 25px 20px;
+    text-align: left;
+    position: relative;
+    transition: transform 0.3s ease;
+  }
+
+  .card:hover {
+    transform: translateY(-8px);
+  }
+
+  .card .top-bar {
+    position: absolute;
+    top: -6px;
+    left: 20px;
+    width: 60%;
+    height: 5px;
+    background: #ef3b35;
+    border-radius: 5px;
+  }
+
+  .icon {
+    font-size: 30px;
+    color: #ef3b35;
+    margin-bottom: 12px;
+  }
+
+  .number {
+    font-size: 22px;
+    font-weight: 700;
+    color: #000;
+  }
+
+  .label {
+    font-size: 13px;
+    color: #6b6f75;
+    line-height: 1.4;
+  }
+
+  /* Responsive */
+  @media(max-width: 900px) {
+    .stats {
+      flex-direction: column;
+      align-items: center;
+      gap: 30px;
+      padding-top: 0;
+    }
+    svg { display: none; }
+  }
+.hero{
+  font-family: 'Poppins', sans-serif;
+    background: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+  .timeline {
+    position: relative;
+    width: 100%;
+    
+    padding: 60px 20px;
+  }
+.redsquare{
+  height: 60px;
+  width: 60px;
+  background-color: red;
+  margin-top: 510px;
+}
+.wrong{
+font-size: 30px;
+font-family: 'Times New Roman', Times, serif;
+margin-left: 120px;
+padding-top: 40px;
+}
+.bold{
+  font-weight: bold;
+}
+
+    .solutions-section {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 80px 20px;
+      
+    }
+
+    .solutions-section h2 {
+      font-size: 32px;
+      font-weight: 500;
+      color: #fff;
+    }
+
+    .solutions-section h2 span {
+      font-weight: 700;
+    }
+
+    .underline {
+      width: 60px;
+      height: 3px;
+      background-color: #ef3b35;
+      margin-top: 8px;
+      margin-bottom: 50px;
+    }
+
+    .solutions-container {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .solution-box {
+      flex: 1;
+      min-width: 300px;
+      background-color: transparent;
+      color: #fff;
+      text-align: left;
+    }
+
+    .solution-box i {
+      font-size: 48px;
+      color: #ef3b35;
+      margin-bottom: 20px;
+      display: inline-block;
+    }
+
+    .solution-box h3 {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 15px;
+      color: #fff;
+    }
+
+    .solution-box p {
+      font-size: 14px;
+      color: #d1d1d1;
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
+
+    .solution-box a {
+      color: #ef3b35;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.3s ease;
+    }
+
+    .solution-box a:hover {
+      text-decoration: underline;
+      transform: translateX(3px);
+    }
+
+    @media(max-width: 900px) {
+      .solutions-container {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+.next{
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #0d0d12;
+      color: #fff;
+}
+ .service-section {
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .section-header {
+      font-size: 1.6rem;
+      margin-bottom: 2rem;
+    }
+
+    .section-header strong {
+      color: black;
+    }
+
+    .card-grid {
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+
+    .feature-card {
+      background-color: #fff;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      flex: 1;
+      min-width: 280px;
+      max-width: 360px;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .card-image {
+      height: 180px;
+      background-color: #ccc;
+      background-size: cover;
+      background-position: center;
+    }
+
+    .card-content {
+      padding: 1.2rem;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card-title {
+      font-size: 1.1rem;
+      font-weight: bold;
+      margin-bottom: 0.5rem;
+    }
+
+    .card-description {
+      font-size: 0.9rem;
+      color: #555;
+      margin-bottom: 1rem;
+    }
+
+    .card-button {
+      align-self: flex-start;
+      padding: 0.5rem 1rem;
+      background-color: black;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    @media (max-width: 768px) {
+      .card-grid {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+    .page{
+            font-family: 'Segoe UI', sans-serif;
+      background-color: #f4f6f8;
+      margin: 0;
+      padding: 2rem;
+      color: #222;
+    }
+/* theme.css */
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background-color: #faf7f7;
+  color: #ffffff;
+}
+
+.promo-banner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50vh;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.text-container {
+  max-width: 640px;
+}
+
+.headline {
+  font-size: 2rem;
+  font-weight: 400;
+  margin-bottom: 12px;
+}
+
+.highlight {
+  font-weight: 700;
+}
+
+.description {
+  font-size: 1rem;
+  color: #bbbbbb;
+  margin-bottom: 32px;
+}
+
+.button-row {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+}
+
+.btn-individual,
+.btn-enterprise {
+  text-decoration: none;
+  padding: 14px 24px;
+  border: 1px solid #ffffff;
+  border-radius: 8px;
+  color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+.btn-individual:hover,
+.btn-enterprise:hover {
+  background-color: #ffffff;
+  color: #121212;
+}
+/* Footer Styles */
+.site-footer {
+  background-color: #faf5f5;
+  color: #333;
+  padding: 40px 20px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #111;
+}
+
+.footer-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-list li {
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.footer-notes {
+  border-top: 1px solid #ddd;
+  padding-top: 20px;
+}
+
+.note-block {
+  margin-bottom: 20px;
+}
+
+.note-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #222;
+}
+
+.note-text {
+  font-size: 0.9rem;
+  color: #666;
+}
